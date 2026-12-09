@@ -1,0 +1,14 @@
+# Sorties de build Maven (regenerees a chaque build)
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Systeme
+Thumbs.db
+.DS_Store
